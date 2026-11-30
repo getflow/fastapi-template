@@ -975,14 +975,14 @@ files = [
 
 [[package]]
 name = "sentry-sdk"
-version = "2.73.0"
+version = "2.77.0"
 description = "Python client for Sentry (https://sentry.io)"
 optional = false
 python-versions = ">=3.6"
 groups = ["main"]
 files = [
-    {file = "sentry_sdk-2.73.0-py3-none-any.whl", hash = "sha256:0bcfa6928ea5adbb89591858b514d27adac27c7a3cccc31b20ed10e0b09eda9e"},
-    {file = "sentry_sdk-2.73.0.tar.gz", hash = "sha256:4a2ab97b16e4693c325ab361c7bbbb346dbc7d0bc0150922d795a25bac8d5280"},
+    {file = "sentry_sdk-2.77.0-py3-none-any.whl", hash = "sha256:994e09dc433129323511c424c31f6f1a3c7ae2950c7b224d3cdea85d7b20d11e"},
+    {file = "sentry_sdk-2.77.0.tar.gz", hash = "sha256:23ae3aa73b440ad45f335a7e10218df73dce1a951d6e2743da7a03ad1f173870"},
 ]
 
 [package.dependencies]
@@ -1261,4 +1261,4 @@ python-discovery = ">=1.6.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<4.0"
-content-hash = "0b254a5f2a14a8ab97dd30e3179250937311bd6b6433496febc22741fb0ef92a"
+content-hash = "30fa6d321c453120fd7e8c36b23a41010dc2c25480ed943f2acfeb2e867eb2c8"
